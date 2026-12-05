@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 870" role="img" aria-labelledby="title desc">
+<title id="title">Abhirami's skill atlas</title>
+<desc id="desc">Six connected areas: data and analytics, machine learning, generative AI, visualization, vision and graphs, and building with cloud tools.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#191a22"/><stop offset="1" stop-color="#0d0f15"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#df3955" stop-opacity=".20"/><stop offset="1" stop-color="#df3955" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="35" height="35" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#8c90a2" opacity=".18"/></pattern>
+</defs>
+<rect width="1400" height="870" rx="12" fill="url(#bg)"/>
+<rect width="1400" height="870" rx="12" fill="url(#grid)"/>
+<circle cx="1195" cy="110" r="260" fill="url(#glow)"/>
+<path d="M48 50h40" stroke="#f45d76" stroke-width="5"/>
+<text x="103" y="57" fill="#f68c9d" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="4">A CLOSER LOOK AT MY TOOLKIT</text>
+<text x="47" y="128" fill="#f7f2ec" font-family="Georgia, serif" font-size="56">Data, models, meaning.</text>
+<text x="49" y="160" fill="#a4a5b1" font-family="Arial, sans-serif" font-size="21">The tools I bring together to turn questions into useful work.</text>
+<g fill="none" stroke="#6b6b79" stroke-opacity=".30"><circle cx="1233" cy="99" r="64"/><circle cx="1233" cy="99" r="40"/><path d="M1168 99h130M1233 34v130M1188 54l90 90M1278 54l-90 90"/></g>
+<circle cx="1233" cy="35" r="5" fill="#fb7185"/><circle cx="1270" cy="114" r="4" fill="#6dded2"/><circle cx="1204" cy="128" r="4" fill="#b6a1ff"/>
+
+<g transform="translate(42 195)">
+  <rect width="642" height="174" rx="14" fill="#171921" stroke="#3b3d49"/>
+  <rect x="1" y="1" width="5" height="172" rx="2" fill="#fb7185"/>
+  <text x="27" y="39" fill="#fb7185" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3">01  /  DATA &amp; ANALYTICS</text>
+  <circle cx="602" cy="30" r="10" fill="none" stroke="#fb7185" stroke-opacity=".65" stroke-width="2"/><circle cx="602" cy="30" r="3" fill="#fb7185"/>
+  <text x="27" y="91" fill="#f4f2ef" font-family="Arial, sans-serif" font-size="28" font-weight="700">Python  ·  R  ·  SQL</text>
+  <text x="27" y="136" fill="#b8bac3" font-family="Arial, sans-serif" font-size="26">pandas  ·  NumPy  ·  statistics</text>
+</g>
+<g transform="translate(716 195)">
+  <rect width="642" height="174" rx="14" fill="#171921" stroke="#3b3d49"/>
+  <rect x="1" y="1" width="5" height="172" rx="2" fill="#b6a1ff"/>
+  <text x="27" y="39" fill="#b6a1ff" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3">02  /  MACHINE LEARNING</text>
+  <circle cx="602" cy="30" r="10" fill="none" stroke="#b6a1ff" stroke-opacity=".65" stroke-width="2"/><circle cx="602" cy="30" r="3" fill="#b6a1ff"/>
+  <text x="27" y="91" fill="#f4f2ef" font-family="Arial, sans-serif" font-size="28" font-weight="700">PyTorch  ·  TensorFlow  ·  Keras</text>
+  <text x="27" y="136" fill="#b8bac3" font-family="Arial, sans-serif" font-size="26">scikit-learn  ·  XGBoost  ·  TabNet</text>
+</g>
+<g transform="translate(42 395)">
+  <rect width="642" height="174" rx="14" fill="#171921" stroke="#3b3d49"/>
+  <rect x="1" y="1" width="5" height="172" rx="2" fill="#6dded2"/>
+  <text x="27" y="39" fill="#6dded2" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3">03  /  GENERATIVE AI</text>
+  <circle cx="602" cy="30" r="10" fill="none" stroke="#6dded2" stroke-opacity=".65" stroke-width="2"/><circle cx="602" cy="30" r="3" fill="#6dded2"/>
+  <text x="27" y="91" fill="#f4f2ef" font-family="Arial, sans-serif" font-size="28" font-weight="700">Hugging Face  ·  LangChain  ·  RAG</text>
+  <text x="27" y="136" fill="#b8bac3" font-family="Arial, sans-serif" font-size="26">Whisper  ·  PEFT  ·  QLoRA</text>
+</g>
+<g transform="translate(716 395)">
+  <rect width="642" height="174" rx="14" fill="#171921" stroke="#3b3d49"/>
+  <rect x="1" y="1" width="5" height="172" rx="2" fill="#f5c67b"/>
+  <text x="27" y="39" fill="#f5c67b" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3">04  /  VISUALIZATION</text>
+  <circle cx="602" cy="30" r="10" fill="none" stroke="#f5c67b" stroke-opacity=".65" stroke-width="2"/><circle cx="602" cy="30" r="3" fill="#f5c67b"/>
+  <text x="27" y="91" fill="#f4f2ef" font-family="Arial, sans-serif" font-size="28" font-weight="700">Tableau  ·  Power BI  ·  Matplotlib</text>
+  <text x="27" y="136" fill="#b8bac3" font-family="Arial, sans-serif" font-size="26">Seaborn  ·  Streamlit  ·  dashboards</text>
+</g>
+<g transform="translate(42 595)">
+  <rect width="642" height="174" rx="14" fill="#171921" stroke="#3b3d49"/>
+  <rect x="1" y="1" width="5" height="172" rx="2" fill="#91c1fc"/>
+  <text x="27" y="39" fill="#91c1fc" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3">05  /  VISION &amp; GRAPHS</text>
+  <circle cx="602" cy="30" r="10" fill="none" stroke="#91c1fc" stroke-opacity=".65" stroke-width="2"/><circle cx="602" cy="30" r="3" fill="#91c1fc"/>
+  <text x="27" y="91" fill="#f4f2ef" font-family="Arial, sans-serif" font-size="28" font-weight="700">OpenCV  ·  YOLOv8  ·  PyG</text>
+  <text x="27" y="136" fill="#b8bac3" font-family="Arial, sans-serif" font-size="26">Graph neural networks  ·  GNNExplainer</text>
+</g>
+<g transform="translate(716 595)">
+  <rect width="642" height="174" rx="14" fill="#171921" stroke="#3b3d49"/>
+  <rect x="1" y="1" width="5" height="172" rx="2" fill="#f9a8d4"/>
+  <text x="27" y="39" fill="#f9a8d4" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3">06  /  BUILD &amp; CLOUD</text>
+  <circle cx="602" cy="30" r="10" fill="none" stroke="#f9a8d4" stroke-opacity=".65" stroke-width="2"/><circle cx="602" cy="30" r="3" fill="#f9a8d4"/>
+  <text x="27" y="91" fill="#f4f2ef" font-family="Arial, sans-serif" font-size="28" font-weight="700">Git  ·  Docker  ·  Jupyter  ·  GCP</text>
+  <text x="27" y="136" fill="#b8bac3" font-family="Arial, sans-serif" font-size="26">MongoDB  ·  MySQL  ·  AWS basics</text>
+</g>
+<text x="48" y="834" fill="#9b9aa6" font-family="Arial, sans-serif" font-size="16" letter-spacing="2">CURIOUS BY NATURE  ·  BUILT WITH INTENTION</text>
+</svg>

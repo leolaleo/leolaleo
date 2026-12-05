@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/profile-animated.gif" width="100%" alt="Abhirami Kathirvel — data science, machine learning, visualization, and healthcare AI. An animated network and heartbeat accompany the introduction." />
+  <img src="assets/profile-animated.gif" width="100%" alt="Abhirami Kathirvel: data science, machine learning, visualization, and healthcare AI. An animated network and heartbeat accompany the introduction." />
 </p>
 
 <p align="center">
-  <a href="https://abhirami-kathirvel.netlify.app/"><img alt="Explore my portfolio" src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-EF334C?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/abhirami-kathirvel-a49a7b223/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LINKEDIN-1769AA?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
-  <a href="mailto:abhiramikathirvel@gmail.com"><img alt="Send me an email" src="https://img.shields.io/badge/SAY_HELLO-333842?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
+  <a href="https://abhirami-kathirvel.netlify.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/abhirami-kathirvel-a49a7b223/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="mailto:abhiramikathirvel@gmail.com"><strong>Say hello</strong></a>
 </p>
 
 <p align="center"><strong>Data science</strong> &nbsp;✦&nbsp; <strong>Machine learning</strong> &nbsp;✦&nbsp; <strong>Human-centered AI</strong></p>
@@ -16,46 +16,29 @@
 
 I'm an electrical and computer engineering master's student at **Rice University**, working across data science, visualization, and AI. I enjoy finding patterns in complex data and turning them into tools people can actually use.
 
-My work has taken me from modeling the heart to making historical records searchable. I'm especially interested in healthcare, thoughtful model evaluation, and communicating results clearly—including the parts that don't work as expected. I've also supported students as a teaching assistant in programming for data science and imaging and vision.
+My work has taken me from modeling the heart to making historical records searchable. I'm especially interested in healthcare, thoughtful model evaluation, and communicating results clearly, including the parts that don't work as expected. I've also supported students as a teaching assistant in programming for data science and imaging and vision.
 
 🎯 **Currently exploring:** full-time opportunities in data science, analytics, machine learning, and AI.
 
-### 🧰 My toolkit
+### ✳️ My skill atlas
 
-**Languages & data**
+<p align="center">
+  <img src="assets/skills-atlas.svg" width="100%" alt="My skill atlas covers data and analytics, machine learning, generative AI, visualization, vision and graphs, and building with cloud tools." />
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+<!-- interactive-atlas-link -->
 
-**Machine learning & deep learning**
+<details>
+<summary><strong>Explore the full toolkit</strong></summary>
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-EF6C00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-7D456E?style=for-the-badge)
-![Graph neural networks](https://img.shields.io/badge/Graph_Neural_Networks-61478F?style=for-the-badge)
+- **Data and analysis:** Python, R, SQL, pandas, NumPy, statistical analysis, data pipelines
+- **Machine learning:** PyTorch, TensorFlow, Keras, scikit-learn, XGBoost, TabNet, time-series modeling
+- **Generative AI:** retrieval-augmented generation, LLM evaluation, Hugging Face, LangChain, Whisper, PEFT, QLoRA
+- **Visualization:** Tableau, Power BI, Matplotlib, Seaborn, Streamlit, interactive dashboards
+- **Vision and graphs:** OpenCV, YOLOv8, PyTorch Geometric, graph neural networks, GNNExplainer
+- **Building and cloud:** Git, Docker, Jupyter, Google Cloud, MongoDB, MySQL, AWS basics
 
-**Generative AI & language**
-
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-E9B330?style=for-the-badge&logo=huggingface&logoColor=black)
-![LangChain](https://img.shields.io/badge/LangChain-256C5E?style=for-the-badge&logo=langchain&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-BC4660?style=for-the-badge)
-![LLM evaluation](https://img.shields.io/badge/LLM_Evaluation-8B4D7B?style=for-the-badge)
-![Whisper](https://img.shields.io/badge/Whisper-525F70?style=for-the-badge)
-
-**Visualization & building**
-
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-29627E?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-557899?style=for-the-badge)
-![Streamlit](https://img.shields.io/badge/Streamlit-EF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Git](https://img.shields.io/badge/Git-E85E3C?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-D8611B?style=for-the-badge&logo=jupyter&logoColor=white)
+</details>
 
 ### 🚀 Projects I've worked on
 
@@ -101,7 +84,7 @@ My work has taken me from modeling the heart to making historical records search
 <details>
   <summary><strong>🔎 Explore how I approached the graph reasoning project</strong></summary>
   <br />
-  We represented reasoning steps as graph nodes, compared GCN and GAT models with text and graph-feature baselines, and used GNNExplainer to inspect influential steps. The graph-feature baseline outperformed the learned GNNs on AUC and PR-AUC—an important part of the result, not something to hide.
+  We represented reasoning steps as graph nodes, compared GCN and GAT models with text and graph-feature baselines, and used GNNExplainer to inspect influential steps. The graph-feature baseline outperformed the learned GNNs on AUC and PR-AUC. That comparison is an important part of the result.
   <br /><br />
   <a href="https://github.com/Latthika/Reasoning-as-Graphs-Detecting-and-Localising-LLM-Reasoning-Failures-with-Graph-Neural-Networks">Explore the collaborative repository</a>
 </details>
