@@ -7,9 +7,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abhirami-kathirvel-a49a7b223/">LinkedIn ↗</a> &nbsp; · &nbsp;
-  <a href="mailto:abhiramikathirvel@gmail.com">Email ↗</a> &nbsp; · &nbsp;
-  <a href="https://github.com/leolaleo?tab=repositories">Explore my repositories ↗</a>
+  <a href="https://www.linkedin.com/in/abhirami-kathirvel-a49a7b223/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:abhiramikathirvel@gmail.com">Email</a> &nbsp; · &nbsp;
+  <a href="https://github.com/leolaleo?tab=repositories">Explore my repositories</a>
 </p>
 
 ---
@@ -19,6 +19,8 @@
 I'm an electrical and computer engineering master's student at **Rice University**, working across data science, visualization, and AI. I like finding patterns in complex data and turning them into tools people can actually use.
 
 My work has taken me from modeling the heart to making historical records searchable. I'm especially interested in healthcare, thoughtful evaluation, and communicating results clearly—including the parts that don't work as expected.
+
+At Rice, I've also supported students as a teaching assistant in programming for data science and imaging and vision.
 
 **Currently exploring:** full-time opportunities in data science, data analytics, machine learning, and AI.
 
@@ -39,7 +41,7 @@ My work has taken me from modeling the heart to making historical records search
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>03 &nbsp; 📊 <a href="https://github.com/leolaleo/Directories_to_Data_1900">Directories to Data ↗</a></strong><br /><br />
+      <strong>03 &nbsp; 📊 <a href="https://github.com/leolaleo/Directories_to_Data_1900">Directories to Data</a></strong><br /><br />
       Turned scanned Houston city directories into 5,621 structured entries and an interactive dashboard for exploring people, occupations, and connections.<br /><br />
       <sub>DATA PIPELINES · COMPUTER VISION · VISUALIZATION</sub>
     </td>
@@ -72,5 +74,5 @@ Co-author · Multimodal generation · Journal of Innovative Image Processing, 20
 
 <p align="center">
   <em>Curious about data, people, and the space in between.</em><br />
-  Let's build something useful together. &nbsp; <a href="mailto:abhiramikathirvel@gmail.com">Say hello ↗</a>
+  Let's build something useful together. &nbsp; <a href="mailto:abhiramikathirvel@gmail.com">Say hello</a>
 </p>
