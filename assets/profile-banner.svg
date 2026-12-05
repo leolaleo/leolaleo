@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 480" role="img" aria-labelledby="title desc">
+  <title id="title">Abhirami Kathirvel — Data, insight, impact</title>
+  <desc id="desc">An editorial black and cream banner with red data points, a network diagram and a heartbeat-inspired line.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b1c20"/>
+      <stop offset="1" stop-color="#0b0c0f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#e33146" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#e33146" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#f5f1e9" opacity=".19"/>
+    </pattern>
+    <clipPath id="frame"><rect x="0" y="0" width="1400" height="480" rx="8"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1400" height="480" fill="url(#bg)"/>
+    <circle cx="1117" cy="235" r="310" fill="url(#glow)"/>
+    <rect x="1010" width="390" height="480" fill="url(#dots)" opacity=".46"/>
+    <path d="M0 1H1400M0 479H1400" stroke="#f5f1e9" stroke-opacity=".14"/>
+    <path d="M58 50h38" stroke="#ef324c" stroke-width="5"/>
+    <text x="110" y="56" fill="#ece8e0" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="4">HELLO, I'M</text>
+    <text x="55" y="162" fill="#f6f2ea" font-family="Georgia, 'DejaVu Serif', serif" font-size="88" letter-spacing="-3">Abhirami</text>
+    <text x="55" y="254" fill="#f6f2ea" font-family="Georgia, 'DejaVu Serif', serif" font-size="88" letter-spacing="-3">Kathirvel<tspan fill="#ef324c">.</tspan></text>
+    <path d="M59 293h500" stroke="#f5f1e9" stroke-opacity=".24"/>
+    <text x="60" y="335" fill="#f5f1e9" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="19" letter-spacing="2.8">DATA SCIENCE  /  AI  /  VISUALIZATION</text>
+    <text x="60" y="374" fill="#aaa9aa" font-family="Arial, Helvetica, sans-serif" font-size="18">Finding meaning in data. Making it useful for people.</text>
+    <text x="60" y="438" fill="#ef5267" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="3">RICE UNIVERSITY  ·  HOUSTON, TX</text>
+    <g transform="translate(1097 230)" fill="none">
+      <circle r="150" stroke="#eee9e1" stroke-opacity=".14"/>
+      <circle r="119" stroke="#eee9e1" stroke-opacity=".25"/>
+      <circle r="84" stroke="#ef5267" stroke-opacity=".53"/>
+      <circle r="43" stroke="#eee9e1" stroke-opacity=".22"/>
+      <path d="M-150 0H150M0-150V150M-106-106L106 106M106-106L-106 106" stroke="#eee9e1" stroke-opacity=".10"/>
+      <path d="M-127-78L-71 24 6-93 85-58 114 34 38 108-58 102-127-78ZM-71 24L85-58M6-93L38 108M-58 102L114 34M-127-78L38 108" stroke="#f2eae2" stroke-opacity=".24" stroke-width="1.2"/>
+      <path d="M-208 7h78l17-30 14 63 21-83 17 50h31l12-14 14 14h37l12-21 13 21h146" stroke="#ef5267" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <g fill="#f7f2e9">
+        <circle cx="-127" cy="-78" r="4"/><circle cx="-71" cy="24" r="4"/><circle cx="6" cy="-93" r="4"/><circle cx="85" cy="-58" r="4"/><circle cx="114" cy="34" r="4"/><circle cx="38" cy="108" r="4"/><circle cx="-58" cy="102" r="4"/>
+      </g>
+      <circle cx="6" cy="-93" r="8" fill="#ef5267" fill-opacity=".3"/>
+      <circle cx="114" cy="34" r="8" fill="#ef5267" fill-opacity=".3"/>
+    </g>
+    <text x="1140" y="430" fill="#8e8e91" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2">IDEAS → INSIGHT</text>
+  </g>
+</svg>
