@@ -23,10 +23,10 @@ My work has taken me from modeling the heart to making historical records search
 ### ✳️ My skill atlas
 
 <p align="center">
-  <img src="assets/skills-atlas.svg" width="100%" alt="My skill atlas covers data and analytics, machine learning, generative AI, visualization, vision and graphs, and building with cloud tools." />
+  <a href="https://leolaleo.github.io/leolaleo/"><img src="assets/skills-atlas.svg" width="100%" alt="My skill atlas covers data and analytics, machine learning, generative AI, visualization, vision and graphs, and building with cloud tools. Open the interactive experience." /></a>
 </p>
 
-<!-- interactive-atlas-link -->
+<p align="center"><a href="https://leolaleo.github.io/leolaleo/"><strong>Explore the interactive skill atlas</strong></a><br />Move your cursor over the network and choose a skill area.</p>
 
 <details>
 <summary><strong>Explore the full toolkit</strong></summary>
