@@ -44,6 +44,13 @@ My work has taken me from modeling the heart to making historical records search
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <strong>🧩 <a href="https://github.com/leolaleo/blueprint-paper-to-architecture">Blueprint: Paper to Architecture</a></strong> · <a href="https://leolaleo.github.io/blueprint-paper-to-architecture/">Try the interactive demo</a><br /><br />
+      Explore AI research papers through interactive architecture diagrams, suggested source quotes, and generated code. Built with JavaScript, SVG, PDF.js, and local or cloud language models.<br /><br />
+      <sub>AI · DATA VISUALIZATION · JAVASCRIPT · RESEARCH TOOLS</sub>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <strong>🫀 Cardiovascular digital twin</strong><br /><br />
       Using simulated heart-failure physiology and machine learning to explore how cardiovascular parameters can be estimated from waveforms, in collaboration with UTHealth Houston.<br /><br />
