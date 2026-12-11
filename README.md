@@ -44,10 +44,15 @@ My work has taken me from modeling the heart to making historical records search
 
 <table>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <strong>🧩 <a href="https://github.com/leolaleo/blueprint-paper-to-architecture">Blueprint: Paper to Architecture</a></strong> · <a href="https://leolaleo.github.io/blueprint-paper-to-architecture/">Try the interactive demo</a><br /><br />
       Explore AI research papers through interactive architecture diagrams, suggested source quotes, and generated code. Built with JavaScript, SVG, PDF.js, and local or cloud language models.<br /><br />
       <sub>AI · DATA VISUALIZATION · JAVASCRIPT · RESEARCH TOOLS</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>📊 <a href="https://github.com/leolaleo/ask-my-spreadsheet">Ask My Spreadsheet</a></strong> · <a href="https://leolaleo.github.io/ask-my-spreadsheet/">Try the guided demo</a><br /><br />
+      Turn plain-English questions about CSV files into SQL and explore the results. Includes a fine-tuned small language model and examples that compare its SQL with checked answers.<br /><br />
+      <sub>TEXT-TO-SQL · LORA · DATA ANALYSIS</sub>
     </td>
   </tr>
   <tr>
