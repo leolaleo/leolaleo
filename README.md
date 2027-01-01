@@ -14,11 +14,19 @@
 
 ### Hi, I'm Abhirami 👋
 
-I'm an electrical and computer engineering master's student at **Rice University**, working across data science, visualization, and AI. I enjoy finding patterns in complex data and turning them into tools people can actually use.
+I graduated from **Rice University** with a master's in electrical and computer engineering. I work across data science, visualization, and AI. I enjoy finding patterns in complex data and turning them into tools people can actually use.
 
 My work has taken me from modeling the heart to making historical records searchable. I'm especially interested in healthcare, thoughtful model evaluation, and communicating results clearly, including the parts that don't work as expected. I've also supported students as a teaching assistant in programming for data science and imaging and vision.
 
 🎯 **Currently exploring:** full-time opportunities in data science, analytics, machine learning, and AI.
+
+### What I’m working on
+
+**[ForecastLedger](https://github.com/leolaleo/ForecastLedger) · Weekly flu forecasts**
+
+My first model predicted 63,998 hospital admissions for the week ending January 24, 2026. The recorded total was 16,633. That miss changed how I evaluate forecasts. I now publish the predictions before the results come in so anyone can check them later.
+
+The [first live forecast](https://github.com/leolaleo/ForecastLedger/blob/main/records/forecasts/2026-12-30.receipt.json) covered 52 locations on December 30, 2026. [Follow the weekly record ↗](https://leolaleo.github.io/ForecastLedger/#live)
 
 ### ✳️ My skill atlas
 
@@ -40,9 +48,33 @@ My work has taken me from modeling the heart to making historical records search
 
 </details>
 
-### 🚀 Projects I've worked on
+### 🚀 Selected projects
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/leolaleo/InkCheck">InkCheck</a></strong><br /><br />
+      Was the address 2801 or 280l Broadway? I built a reader that lets people compare OCR predictions with the scan. On 20 lines, human review brought exact matches from 10 to 18.<br /><br />
+      <sub>OCR · COMPUTER VISION · HUMAN REVIEW</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/leolaleo/ExperimentLab">ExperimentLab</a></strong><br /><br />
+      With 3,000 emails for 10,000 customers, who should receive one? I used a randomized experiment to compare targeting strategies under the same budget.<br /><br />
+      <sub>CAUSAL INFERENCE · EXPERIMENT DESIGN · POWER BI</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/leolaleo/OrderLens">OrderLens</a></strong><br /><br />
+      A delivery team can review one order in ten. Change that limit in the dashboard to see which late deliveries the model catches and which it misses.<br /><br />
+      <sub>RISK MODELING · E-COMMERCE · STREAMLIT</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/leolaleo/study-desk">Study Desk</a></strong><br /><br />
+      I designed the study space I wanted for myself. It brings data science lessons, practice questions, focus sessions and short games together in one place.<br /><br />
+      <sub>INTERACTIVE LEARNING · VISUALIZATION · OFFLINE WEB APP</sub>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <strong>🧩 <a href="https://github.com/leolaleo/blueprint-paper-to-architecture">Blueprint: Paper to Architecture</a></strong> · <a href="https://leolaleo.github.io/blueprint-paper-to-architecture/">Try the interactive demo</a><br /><br />
@@ -110,6 +142,13 @@ My work has taken me from modeling the heart to making historical records search
 </details>
 
 <sub>Some research code is maintained in private repositories. The two collaborative repositories above are hosted by Latthika.</sub>
+
+<details>
+  <summary><strong>Earlier internship projects</strong></summary>
+  <br />
+  <a href="https://github.com/leolaleo/CODSOFT"><strong>CodSoft</strong></a> · Customer churn, credit card fraud detection and movie genre classification.<br />
+  <a href="https://github.com/leolaleo/OIBSIP"><strong>Oasis Infobyte</strong></a> · Used car pricing, unemployment in India and iris classification.
+</details>
 
 ### 📚 Publications
 
