@@ -11,7 +11,7 @@ I like questions that start with a measurement. What can a pressure waveform tel
 
 ## Selected projects
 
-**[Cardiovascular digital twin](https://leolaleo.github.io/leolaleo/#twin)** · [Latthika’s team overview](https://latthika.github.io/cardiovascular-digital-twin/)  
+**[Cardiovascular digital twin](https://latthika.github.io/cardiovascular-digital-twin/)** · Team overview by Latthika  
 I trained XGBoost models to estimate 13 cardiovascular parameters from simulated waveforms. Our four-person team worked with UTHealth Houston.
 
 **[Federated learning for breast cancer diagnosis](https://github.com/Latthika/Federated-Learning-for-Privacy-Preserving-Breast-Cancer-Diagnosis)** · [Methods and limitations](https://github.com/Latthika/Federated-Learning-for-Privacy-Preserving-Breast-Cancer-Diagnosis#what-the-main-experiments-did)  
@@ -32,11 +32,9 @@ Was the street number `2801` or `280l`? I built an OCR reader that shows the ori
 
 ## Skills
 
-**ML and vision** · PyTorch, scikit-learn, XGBoost, OpenCV, PyTorch Geometric  
-**Data and visualization** · Python, SQL, R, pandas, Power BI, Tableau  
-**Language and deployment** · RAG, QLoRA, FastAPI, Docker, GitHub Actions
+[![Skill atlas with data, machine learning, language, vision, visualization and engineering tools](assets/skills-atlas.svg)](https://leolaleo.github.io/leolaleo/#skills)
 
-[See where I used each skill ↗](https://leolaleo.github.io/leolaleo/#skills)
+[Explore skills by category ↗](https://leolaleo.github.io/leolaleo/#skills)
 
 ## Publications
 
