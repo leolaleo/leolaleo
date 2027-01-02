@@ -1,133 +1,71 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="An interactive look at the data science, machine learning, and AI work of Abhirami Kathirvel.">
-  <meta name="theme-color" content="#101117">
-  <title>Abhirami Kathirvel | Data, models, meaning</title>
-  <style>
-    :root{color-scheme:dark;--bg:#101117;--panel:#191b24;--ink:#f7f4ed;--muted:#b6b6c3;--line:#383b47;--red:#fb6d83;--teal:#77ded5;--lav:#baaaff;--gold:#f3c77f;--blue:#9bc6ff;--pink:#f4a9d0;--pad:clamp(22px,6vw,92px);--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;overflow-x:hidden}a{color:inherit}button{font:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:4px}.skip{position:fixed;top:8px;left:8px;z-index:50;background:#fff;color:#111;padding:10px;transform:translateY(-150%)}.skip:focus{transform:translateY(0)}
-    .progress{position:fixed;inset:0 auto auto 0;width:0;height:3px;background:linear-gradient(90deg,var(--red),var(--lav),var(--teal));z-index:20}.topbar{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:18px var(--pad);border-bottom:1px solid #ffffff1a;background:#101117e8;position:relative;z-index:5}.brand{text-decoration:none;font-weight:800;letter-spacing:.05em;font-size:15px}.brand span{color:var(--red)}.topbar nav{display:flex;gap:clamp(16px,3vw,38px);align-items:center}.topbar nav a{font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:#d5d3d7;text-decoration:none}.topbar nav a:hover{color:var(--teal)}
-    .hero{min-height:min(860px,calc(100vh - 76px));position:relative;display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:10px;padding:58px var(--pad) 74px;isolation:isolate}.hero:before{content:"";position:absolute;width:620px;height:620px;right:-170px;top:3%;background:radial-gradient(circle,#fb6d8322,transparent 66%);pointer-events:none;z-index:-1}.eyebrow{font-size:12px;letter-spacing:.19em;text-transform:uppercase;color:var(--red);font-weight:800}.eyebrow:before{content:"";display:inline-block;width:36px;height:3px;background:currentColor;vertical-align:middle;margin-right:12px}.hero h1{font-family:var(--serif);font-size:clamp(54px,7.8vw,116px);line-height:.99;letter-spacing:-.055em;font-weight:400;margin:28px 0 25px}.hero h1 em{font-style:italic;color:var(--red)}.hero-copy{color:#c0bec7;font-size:clamp(16px,1.35vw,19px);max-width:510px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:33px}.button{display:inline-flex;align-items:center;justify-content:center;gap:14px;padding:13px 19px;border:1px solid #5b5d66;text-decoration:none;font-size:12px;font-weight:750;letter-spacing:.08em;text-transform:uppercase;transition:background .2s,border-color .2s,transform .2s}.button.primary{background:var(--red);border-color:var(--red);color:#15151a}.button:hover{transform:translateY(-3px);border-color:var(--teal)}.button.primary:hover{background:#ff91a2}.hero-bottom{margin-top:48px;color:#aaaab5;font-size:12px;letter-spacing:.12em;text-transform:uppercase}.hero-bottom b{color:var(--teal);font-size:16px}.visual{height:clamp(360px,42vw,610px);min-width:0;position:relative;border:1px solid #ffffff13;background:radial-gradient(circle at 52% 48%,#fb6d8319,transparent 58%),linear-gradient(145deg,#191b23,#111219);overflow:hidden}.visual:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#ffffff25 .7px,transparent .7px);background-size:27px 27px;opacity:.45}.visual-top,.visual-bottom{position:absolute;left:24px;right:24px;display:flex;justify-content:space-between;color:#b6b5bf;font-size:10px;letter-spacing:.16em;text-transform:uppercase;z-index:2;pointer-events:none}.visual-top{top:22px}.visual-bottom{bottom:22px}.visual canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}.visual-corner{color:var(--red)}
-    main section:not(.hero){padding:100px var(--pad)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin:0 0 35px}.section-head h2{font:400 clamp(41px,5vw,70px)/1.04 var(--serif);letter-spacing:-.035em;margin:12px 0 0}.section-head p{color:var(--muted);max-width:350px;margin:0}.atlas{border-top:1px solid var(--line);background:#14151d}.filters{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 25px}.filter{background:transparent;color:#d2d0da;border:1px solid #484a55;border-radius:100px;padding:9px 15px;cursor:pointer;font-size:12px;font-weight:700;letter-spacing:.03em;transition:border-color .2s,background .2s,color .2s}.filter:hover,.filter[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#17171d}.skill-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.skill-card{background:var(--panel);border:1px solid var(--line);min-height:235px;padding:25px;position:relative;overflow:hidden}.skill-card[hidden]{display:none}.skill-card:after{content:"";position:absolute;right:-45px;top:-55px;width:130px;height:130px;border:1px solid currentColor;border-radius:50%;opacity:.20}.skill-card .index{font:12px ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.14em;color:var(--accent)}.skill-card h3{font:400 30px/1.1 var(--serif);margin:22px 0 18px;color:var(--ink)}.skill-card ul{display:flex;gap:7px;flex-wrap:wrap;padding:0;margin:0;list-style:none}.skill-card li{font-size:12px;color:#dedde3;border:1px solid #454650;border-radius:4px;padding:4px 8px}.skill-card:nth-child(1){--accent:var(--red)}.skill-card:nth-child(2){--accent:var(--lav)}.skill-card:nth-child(3){--accent:var(--teal)}.skill-card:nth-child(4){--accent:var(--gold)}.skill-card:nth-child(5){--accent:var(--blue)}.skill-card:nth-child(6){--accent:var(--pink)}
-    .work{border-top:1px solid var(--line)}.projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.project-card{display:flex;flex-direction:column;min-height:310px;padding:25px;background:#191b23;border:1px solid var(--line);text-decoration:none;transform-style:preserve-3d;transition:border-color .25s,transform .25s,box-shadow .25s}.project-card:hover,.project-card:focus-visible{border-color:var(--accent);box-shadow:0 18px 50px #0005}.project-card small{color:var(--accent);text-transform:uppercase;letter-spacing:.12em;font-size:11px;font-weight:750}.project-card h3{font:400 31px/1.08 var(--serif);margin:24px 0 12px}.project-card p{font-size:14px;color:#bbbcc7;margin:0 0 22px}.project-card .go{margin-top:auto;font-size:12px;font-weight:750;letter-spacing:.07em;text-transform:uppercase;color:var(--accent)}.project-card:nth-child(1){--accent:var(--red)}.project-card:nth-child(2){--accent:var(--teal)}.project-card:nth-child(3){--accent:var(--lav)}.closing{padding:90px var(--pad);border-top:1px solid var(--line);background:radial-gradient(circle at 75% 60%,#fa617a1c,transparent 40%),#14151d}.closing h2{font:400 clamp(42px,6vw,78px)/1.04 var(--serif);letter-spacing:-.04em;margin:15px 0}.closing p{color:var(--muted);max-width:540px}.footlinks{display:flex;gap:24px;flex-wrap:wrap;margin-top:30px}.footlinks a{font-size:13px;text-decoration:none;border-bottom:1px solid var(--red);padding-bottom:3px}.footer{padding:25px var(--pad);display:flex;justify-content:space-between;gap:20px;color:#9594a1;font-size:11px;letter-spacing:.1em;text-transform:uppercase}
-    .js .reveal{opacity:0;transform:translateY(25px);transition:opacity .7s ease,transform .7s ease}.js .reveal.visible{opacity:1;transform:none}
-    @media(max-width:900px){.hero{grid-template-columns:1fr;min-height:0;padding-top:70px}.hero h1{font-size:clamp(56px,10vw,86px)}.visual{height:420px;margin-top:35px}.skill-grid,.projects{grid-template-columns:repeat(2,minmax(0,1fr))}.section-head{align-items:start;flex-direction:column}.project-card{min-height:270px}}
-    @media(max-width:580px){.topbar{align-items:flex-start}.topbar nav{gap:12px;flex-wrap:wrap;justify-content:flex-end}.topbar nav a{font-size:10px}.hero{padding-top:54px}.hero h1{font-size:clamp(49px,14vw,73px)}.hero-bottom{margin-top:32px}.visual{height:330px}.visual-top,.visual-bottom{left:14px;right:14px;font-size:9px}main section:not(.hero){padding-top:75px;padding-bottom:75px}.skill-grid,.projects{grid-template-columns:1fr}.skill-card{min-height:190px}.project-card{min-height:240px}.footer{display:block}.footer span{display:block;margin:6px 0}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.js .reveal{opacity:1;transform:none}}
-  </style>
-</head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <div class="progress" aria-hidden="true"></div>
-  <header class="topbar">
-    <a class="brand" href="#top">ABHIRAMI<span>.</span> K</a>
-    <nav aria-label="Main navigation"><a href="#skills">Skills</a><a href="#work">Projects</a><a href="https://github.com/leolaleo">GitHub</a><a href="https://abhirami-kathirvel.netlify.app/">Portfolio</a></nav>
-  </header>
-  <main id="main">
-    <section class="hero" id="top">
-      <div class="hero-text">
-        <div class="eyebrow">Data science · AI · visualization</div>
-        <h1>Making data<br><em>mean more.</em></h1>
-        <p class="hero-copy">Hi, I'm Abhirami. I work with data and machine learning to explore questions that matter, from the human heart to the stories hidden in historical records.</p>
-        <div class="hero-actions"><a class="button primary" href="#skills">Explore my toolkit <svg aria-hidden="true" width="13" height="13" viewBox="0 0 16 16" fill="none"><path d="M3 3l9 9M4 12h8V4" stroke="currentColor" stroke-width="1.7"/></svg></a><a class="button" href="#work">See the work <svg aria-hidden="true" width="13" height="13" viewBox="0 0 16 16" fill="none"><path d="M3 3l9 9M4 12h8V4" stroke="currentColor" stroke-width="1.7"/></svg></a></div>
-        <div class="hero-bottom"><b>✳</b> &nbsp; Rice University &nbsp; / &nbsp; Houston, Texas</div>
-      </div>
-      <div class="visual" aria-label="Decorative interactive data network">
-        <div class="visual-top"><span>Curiosity in motion</span><span class="visual-corner">✳</span></div>
-        <canvas id="network" aria-hidden="true"></canvas>
-        <div class="visual-bottom"><span>Move over or touch the network</span><span>Data → insight</span></div>
-      </div>
-    </section>
-    <section class="atlas" id="skills">
-      <div class="section-head reveal"><div><div class="eyebrow">01 / The toolkit</div><h2>Tools with a purpose.</h2></div><p>Different questions call for different tools. Pick a field to explore the ones I use.</p></div>
-      <div class="filters" role="group" aria-label="Filter skills by area">
-        <button class="filter" data-filter="all" aria-pressed="true">All areas</button>
-        <button class="filter" data-filter="data" aria-pressed="false">Data</button>
-        <button class="filter" data-filter="ml" aria-pressed="false">Machine learning</button>
-        <button class="filter" data-filter="genai" aria-pressed="false">Generative AI</button>
-        <button class="filter" data-filter="visuals" aria-pressed="false">Visualization</button>
-        <button class="filter" data-filter="vision" aria-pressed="false">Vision & graphs</button>
-        <button class="filter" data-filter="build" aria-pressed="false">Building</button>
-      </div>
-      <p class="sr-status" id="filter-status" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">Showing all skill areas</p>
-      <div class="skill-grid">
-        <article class="skill-card" data-category="data"><span class="index">01 / DATA</span><h3>Find the signal</h3><ul><li>Python</li><li>R</li><li>SQL</li><li>pandas</li><li>NumPy</li><li>Statistics</li><li>Data pipelines</li></ul></article>
-        <article class="skill-card" data-category="ml"><span class="index">02 / MACHINE LEARNING</span><h3>Model the question</h3><ul><li>PyTorch</li><li>TensorFlow</li><li>Keras</li><li>scikit-learn</li><li>XGBoost</li><li>TabNet</li><li>Time series</li></ul></article>
-        <article class="skill-card" data-category="genai"><span class="index">03 / GENERATIVE AI</span><h3>Work with language</h3><ul><li>RAG</li><li>LLM evaluation</li><li>Hugging Face</li><li>LangChain</li><li>Whisper</li><li>PEFT</li><li>QLoRA</li></ul></article>
-        <article class="skill-card" data-category="visuals"><span class="index">04 / VISUALIZATION</span><h3>Make it clear</h3><ul><li>Tableau</li><li>Power BI</li><li>Matplotlib</li><li>Seaborn</li><li>Streamlit</li><li>Dashboards</li></ul></article>
-        <article class="skill-card" data-category="vision"><span class="index">05 / VISION & GRAPHS</span><h3>See connections</h3><ul><li>OpenCV</li><li>YOLOv8</li><li>PyTorch Geometric</li><li>Graph neural networks</li><li>GNNExplainer</li></ul></article>
-        <article class="skill-card" data-category="build"><span class="index">06 / BUILD & CLOUD</span><h3>Bring it together</h3><ul><li>Git</li><li>Docker</li><li>Jupyter</li><li>GCP</li><li>MySQL</li><li>MongoDB</li><li>AWS basics</li></ul></article>
-      </div>
-    </section>
-    <section class="work" id="work">
-      <div class="section-head reveal"><div><div class="eyebrow">02 / Selected work</div><h2>Ideas, made useful.</h2></div><p>A few projects that show how I move between messy data, careful experiments, and usable results.</p></div>
-      <div class="projects">
-        <a class="project-card reveal" href="https://github.com/leolaleo/Directories_to_Data_1900"><small>Data engineering / visualization</small><h3>Directories to Data</h3><p>Turning historical Houston directories into structured records and an interactive dashboard for exploration.</p><span class="go">View the project</span></a>
-        <a class="project-card reveal" href="https://github.com/Latthika/Reasoning-as-Graphs-Detecting-and-Localising-LLM-Reasoning-Failures-with-Graph-Neural-Networks"><small>Graphs / explainable AI</small><h3>Reasoning as Graphs</h3><p>Exploring how graph models and explainers can help examine where language-model reasoning goes wrong.</p><span class="go">View the team project</span></a>
-        <a class="project-card reveal" href="https://github.com/Latthika/Federated-Learning-for-Privacy-Preserving-Breast-Cancer-Diagnosis"><small>Healthcare / privacy</small><h3>Learning across sites</h3><p>Comparing federated learning methods and privacy trade-offs across simulated clinical clients.</p><span class="go">View the team project</span></a>
-      </div>
-    </section>
-    <section class="closing"><div class="eyebrow">03 / Let's connect</div><h2>Curious about what<br>we could build?</h2><p>I'm interested in data science, visualization, machine learning, and thoughtful AI that helps people make better decisions.</p><div class="footlinks"><a href="https://abhirami-kathirvel.netlify.app/">Visit my portfolio</a><a href="https://github.com/leolaleo">GitHub profile</a><a href="https://www.linkedin.com/in/abhirami-kathirvel-a49a7b223/">LinkedIn</a></div></section>
-  </main>
-  <footer class="footer"><span>Abhirami Kathirvel / Rice University</span><span>Made with curiosity</span></footer>
-  <script>
-  (() => {
-    const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-    document.documentElement.classList.add('js');
-    const reveals = document.querySelectorAll('.reveal');
-    if ('IntersectionObserver' in window && !reduced.matches) {
-      const observer = new IntersectionObserver(entries => entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); } }), {threshold:.12});
-      reveals.forEach(el => observer.observe(el));
-    } else reveals.forEach(el => el.classList.add('visible'));
-
-    const progress = document.querySelector('.progress');
-    const onScroll = () => { const max = document.documentElement.scrollHeight - innerHeight; progress.style.width = (max > 0 ? 100 * scrollY / max : 0) + '%'; };
-    addEventListener('scroll', onScroll, {passive:true}); onScroll();
-    const filters = [...document.querySelectorAll('.filter')];
-    const cards = [...document.querySelectorAll('.skill-card')];
-    filters.forEach(btn => btn.addEventListener('click', () => {
-      filters.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
-      cards.forEach(card => card.hidden = btn.dataset.filter !== 'all' && card.dataset.category !== btn.dataset.filter);
-      document.querySelector('#filter-status').textContent = btn.dataset.filter === 'all' ? 'Showing all skill areas' : 'Showing ' + btn.textContent + ' skills';
-    }));
-
-    const canvas = document.querySelector('#network');
-    const visual = canvas.parentElement;
-    const ctx = canvas.getContext('2d');
-    let width = 0, height = 0, nodes = [], pointer = {x:-1000,y:-1000}, raf = 0;
-    const colors = ['#fb6d83','#b6a1ff','#77ded5','#f3c77f','#9bc6ff'];
-    function resize(){
-      const rect=visual.getBoundingClientRect(); width=rect.width; height=rect.height;
-      const dpr=Math.min(devicePixelRatio || 1, 2); canvas.width=Math.round(width*dpr); canvas.height=Math.round(height*dpr); ctx.setTransform(dpr,0,0,dpr,0,0);
-      const count=width<450?28:43; nodes=Array.from({length:count},(_,i)=>{const angle=i*2.399963; const radius=Math.sqrt((i+.6)/count)*Math.min(width,height)*.39; const ox=width*.5+Math.cos(angle)*radius, oy=height*.5+Math.sin(angle)*radius; return {x:ox,y:oy,ox,oy,vx:0,vy:0,color:colors[i%colors.length],r:i%7===0?4:2.1,phase:i*.73};});
-      if(reduced.matches) draw(0);
-    }
-    function draw(time){
-      ctx.clearRect(0,0,width,height); const t=time*.00035;
-      for(const n of nodes){
-        if(!reduced.matches){const dx=n.x-pointer.x,dy=n.y-pointer.y,dist=Math.hypot(dx,dy)||1; const force=Math.max(0,1-dist/120)*.72; n.vx=(n.vx+(n.ox+Math.sin(t+n.phase)*5-n.x)*.012+dx/dist*force)*.91; n.vy=(n.vy+(n.oy+Math.cos(t*.8+n.phase)*5-n.y)*.012+dy/dist*force)*.91; n.x+=n.vx;n.y+=n.vy;}
-      }
-      for(let i=0;i<nodes.length;i++) for(let j=i+1;j<nodes.length;j++){const a=nodes[i],b=nodes[j],dist=Math.hypot(a.x-b.x,a.y-b.y);if(dist<Math.min(width,height)*.27){ctx.strokeStyle='rgba(191,184,200,'+(.18*(1-dist/(Math.min(width,height)*.27)))+')';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();}}
-      ctx.strokeStyle='rgba(230,224,232,.12)';ctx.lineWidth=1;for(const r of [.19,.30,.40]){ctx.beginPath();ctx.arc(width*.5,height*.5,Math.min(width,height)*r,0,Math.PI*2);ctx.stroke();}
-      for(const n of nodes){ctx.beginPath();ctx.fillStyle=n.color;ctx.globalAlpha=n.r>3?.9:.6;ctx.arc(n.x,n.y,n.r,0,Math.PI*2);ctx.fill();}ctx.globalAlpha=1;
-      if(!reduced.matches && !document.hidden) raf=requestAnimationFrame(draw);
-    }
-    visual.addEventListener('pointermove',e=>{if(!reduced.matches){const r=visual.getBoundingClientRect();pointer={x:e.clientX-r.left,y:e.clientY-r.top};}});
-    visual.addEventListener('pointerleave',()=>pointer={x:-1000,y:-1000});
-    visual.addEventListener('pointerup',()=>pointer={x:-1000,y:-1000});
-    addEventListener('resize',resize,{passive:true});
-    document.addEventListener('visibilitychange',()=>{if(document.hidden)cancelAnimationFrame(raf);else if(!reduced.matches)raf=requestAnimationFrame(draw);});
-    reduced.addEventListener?.('change',()=>{cancelAnimationFrame(raf);resize();if(!reduced.matches)raf=requestAnimationFrame(draw);});
-    resize(); if(!reduced.matches) raf=requestAnimationFrame(draw);
-
-    document.querySelectorAll('.project-card').forEach(card=>{
-      card.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||reduced.matches)return;const r=card.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform=`perspective(900px) rotateX(${-y*3}deg) rotateY(${x*3}deg) translateY(-4px)`;});
-      card.addEventListener('pointerleave',()=>{card.style.transform='';});
-    });
-  })();
-  </script>
-</body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Abhirami Kathirvel | Curiosity in motion</title>
+<style>
+*{box-sizing:border-box}html{background:#0b101a;color:#f7f3eb;scroll-behavior:smooth}body{margin:0;font:17px/1.55 system-ui,sans-serif}a,button{color:inherit;text-underline-offset:5px}a:hover,button:hover{color:#ff907f}button{font:inherit;background:none;cursor:pointer;border:1px solid #58606e;border-radius:32px;padding:9px 17px}a:focus-visible,button:focus-visible{outline:3px solid #87e1dd;outline-offset:4px}
+header{min-height:100vh;min-height:100dvh;position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:space-between;padding:26px 6vw 38px;background:radial-gradient(ellipse at 78% 50%,#251c32,transparent 62%),#090e18}canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-2}header:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#090e18b8,transparent 63%);pointer-events:none}nav,.bar,.links{display:flex;align-items:center;gap:22px;flex-wrap:wrap;font-size:15px}nav,.bar{justify-content:space-between}nav a,.bar a{text-decoration:none}b,.kicker,small{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.11em;text-transform:uppercase;color:#ff9988}nav b{font-size:16px}h1,h2,h3,p{margin:0}h1,h2{font:normal clamp(58px,8.8vw,144px)/.97 Georgia,serif;letter-spacing:-.055em;margin:20px 0 28px}em{color:#ff9988}p{color:#c4cbd7;max-width:64ch}.intro{padding:60px 0;text-shadow:0 2px 14px #090e18}.intro p{max-width:450px;font-size:clamp(17px,1.6vw,22px)}.go{display:inline-block;background:#ff9988;color:#10131e;border-radius:32px;text-decoration:none;padding:13px 22px;margin-top:26px;font-weight:650;font-size:15px;text-shadow:none}.go:hover{background:#a4efe6;color:#10131e}.bar{color:#b8c5d4}.bar button{font-size:13px}header:fullscreen{width:100%;height:100%;overflow:auto}
+main,footer{max-width:1250px;margin:auto;padding:0 6vw}section{padding-top:95px}h2{font-size:clamp(45px,6vw,84px)}h3{font-size:clamp(24px,3vw,38px);line-height:1.17;letter-spacing:-.035em;margin:12px 0 20px}article{display:grid;grid-template-columns:1.6fr 1fr;gap:9%;padding:50px 0;border-top:1px solid #323a47;scroll-margin-top:20px}article:target{border-color:#ff9988}article p{margin:13px 0}.links a{color:#93e2da}.metric{border-left:1px solid #384251;padding-left:24px;align-self:center}.metric strong{display:block;font:normal clamp(33px,4vw,56px) Georgia;color:#ff9988}.metric p{font-size:15px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:26px 0}.grid a{padding:23px;background:#121b28;text-decoration:none;border-radius:14px;border:1px solid #293441}.grid a:hover{border-color:#90ddd9;transform:translateY(-3px)}.grid strong{display:block;font-size:21px;margin-bottom:6px}.grid small{display:block;color:#95e5db;margin-top:18px}footer{padding-block:72px}
+@media(max-width:740px){header:after{background:linear-gradient(#090e1830,#090e18af 45%,transparent 75%)}article,.grid{grid-template-columns:1fr;gap:16px}.bar,nav,.links{gap:12px;font-size:13px}.intro{padding:5vh 0 12vh}.intro p{max-width:330px}.metric{padding-left:16px}.bar span{display:none}.grid a{padding:17px}header{padding-bottom:24px}.intro h1{font-size:clamp(50px,14vw,85px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header id="top"><canvas aria-hidden="true"></canvas>
+<nav><b>AK / 01</b><div class="links"><a href="#work">Projects</a><a href="#skills">Skill atlas</a><a href="https://github.com/leolaleo">GitHub ↗</a></div></nav>
+<div class="intro"><div class="kicker">Abhirami Kathirvel · Rice University</div><h1>Curiosity<br><em>in motion.</em></h1><p>I build models and visual tools to study heart signals, forecast flu admissions and read historical records.</p><a class="go" href="#work">Explore five projects ↓</a></div>
+<div class="bar"><span>Move your cursor or touch the wave</span><div class="links"><button id="pause">Pause motion</button><button id="full">Full screen ↗</button></div></div></header>
+<main><section id="work"><div class="kicker">01 / Research & independent work</div><h2>Selected projects</h2>
+<article id="twin"><div><small>01 / Rice × UTHealth Houston</small><h3>Cardiovascular digital twin</h3><strong>Can we work backward from a heartbeat?</strong><p>I used XGBoost to estimate 13 cardiovascular parameters from simulated waveforms. The model learns the inverse of the simulator, going from observable signals back to the settings that produced them.</p><div class="links"><a href="https://latthika.github.io/cardiovascular-digital-twin/">Teammate’s project site ↗</a></div></div><div class="metric"><strong>24 signals</strong>3,750 samples per signal<p>Simulation study with a four-person team. The research code is private.</p></div></article>
+<article id="federated"><div><small>02 / Rice · Team of three</small><h3>Federated learning for breast cancer diagnosis</h3><strong>What changes when the training data stays separate?</strong><p>We split a public breast cancer dataset across ten simulated hospitals. In the main study, each site trained a local model and we averaged its predictions. We compared that approach with pooling the training data.</p><div class="links"><a href="https://github.com/Latthika/Federated-Learning-for-Privacy-Preserving-Breast-Cancer-Diagnosis">Code & methods ↗</a></div></div><div class="metric"><strong>95.2%</strong>Average MLP accuracy vs. 98.0% pooled<p>Across 50 runs with 114 held-out cases. Scaling before the split may inflate both scores. A separate three-site prototype tested FedAvg and FedProx.</p></div></article>
+<article id="graphs"><div><small>03 / With Latthika Selvamurugan</small><h3>Reasoning as Graphs</h3><strong>Can a graph reveal a wrong answer?</strong><p>We turned LLM reasoning steps into graphs. I worked on graph neural networks, evaluation and GNNExplainer. Both networks labeled every answer correct. A simpler model using eight graph features did better.</p><div class="links"><a href="https://latthika.github.io/Reasoning-as-Graphs-Detecting-and-Localising-LLM-Reasoning-Failures-with-Graph-Neural-Networks/">Project site ↗</a><a href="https://github.com/Latthika/Reasoning-as-Graphs-Detecting-and-Localising-LLM-Reasoning-Failures-with-Graph-Neural-Networks">Code ↗</a></div></div><div class="metric"><strong>0 of 75</strong>Wrong answers caught by the GNNs<p>The networks scored 74.4% accuracy. Checking the errors exposed what that number hid.</p></div></article>
+<article id="forecast"><div><small>04 / Independent · Forecasting</small><h3>ForecastLedger</h3><strong>Can a model tell when flu admissions have peaked?</strong><p>My first model projected 63,998 admissions for the week ending January 24, 2026. The recorded total was 16,633. I built a dashboard to compare the models through the rise and the decline.</p><div class="links"><a href="https://leolaleo.github.io/ForecastLedger/">Dashboard ↗</a><a href="https://leolaleo.github.io/ForecastLedger/demo.html">42-second demo ↗</a><a href="https://github.com/leolaleo/ForecastLedger">Code ↗</a></div></div><div class="metric"><strong>52 locations</strong>Weekly flu admission forecasts<p>The live record began on December 30, 2026. Each forecast gets a dated receipt before outcomes arrive.</p></div></article>
+<article id="ink"><div><small>05 / Independent · Document AI</small><h3>InkCheck</h3><strong>Was it 2801 or 280l Broadway?</strong><p>A lowercase L slipped into a street number in an 1899 directory. I built an OCR reader that keeps the scan, original prediction and human correction together so the next reader can check the evidence.</p><div class="links"><a href="https://github.com/leolaleo/InkCheck/raw/refs/heads/main/InkCheck.html">Download HTML ↗</a><a href="https://github.com/leolaleo/InkCheck">Code ↗</a></div></div><div class="metric"><strong>10 → 18</strong>Exact matches out of 20 lines<p>The higher score includes human review on this sample. The standalone OCR model matched 10 lines.</p></div></article>
+<a class="go" href="https://github.com/leolaleo?tab=repositories">All repositories ↗</a></section>
+<section id="skills"><div class="kicker">02 / Methods in practice</div><h2>Skill atlas</h2><p>Choose a skill to see where I used it.</p><div class="grid"><a href="#twin"><strong>Clinical modeling</strong><p>XGBoost · Signal processing · NumPy</p><small>Digital twin ↗</small></a><a href="#federated"><strong>Machine learning</strong><p>PyTorch · scikit-learn · TabNet</p><small>Federated learning ↗</small></a><a href="#graphs"><strong>Graphs & language</strong><p>PyTorch Geometric · GNNExplainer · NLP</p><small>Reasoning as Graphs ↗</small></a><a href="#forecast"><strong>Time series</strong><p>GRU · Quantile forecasts · GitHub Actions</p><small>ForecastLedger ↗</small></a><a href="#ink"><strong>Computer vision</strong><p>OpenCV · CRNN · FastAPI</p><small>InkCheck ↗</small></a><a href="https://github.com/leolaleo?tab=repositories"><strong>Data & visualization</strong><p>Python · SQL · Power BI · Plotly</p><small>All repositories ↗</small></a></div>
+<details><summary>More tools I use</summary><p>R · Tableau · Streamlit · TensorFlow · Keras · Hugging Face · QLoRA · Whisper · LangChain · YOLOv8 · Docker · Google Cloud · MySQL · MongoDB</p></details></section></main>
+<footer class="links"><a href="#top">Back to top ↑</a><a href="https://abhirami-kathirvel.netlify.app/">Portfolio</a><a href="mailto:abhiramikathirvel@gmail.com">Email</a></footer>
+<script>
+const hero=document.querySelector('header'),canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d'),pause=document.querySelector('#pause'),full=document.querySelector('#full');
+let w,h,t=0,x=-999,y=-999,raf,visible=true,last=0;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+let playing=!reduce.matches;
+function resize(){
+ const d=Math.min(devicePixelRatio,2);
+ w=hero.clientWidth; h=hero.clientHeight;canvas.width=w*d;canvas.height=h*d;ctx.setTransform(d,0,0,d,0,0);paint();
+}
+function paint(){
+ ctx.clearRect(0,0,w,h);
+ const mobile=w<741, center=mobile?.68:.74, baseline=mobile?.756:.52;
+ const gradient=ctx.createLinearGradient(0,0,w,0);
+ gradient.addColorStop(0,'#71dacf');gradient.addColorStop(.49,'#9a96fe');gradient.addColorStop(.77,'#ff887b');gradient.addColorStop(1,'#ffcf99');
+ ctx.strokeStyle=gradient;ctx.fillStyle=gradient;
+ for(let i=0;i<140;i++){
+ const a=((i*.61803+t*.002)%1)*w,b=((i*.3737)%1)*h+8*Math.cos(t+i);
+ ctx.globalAlpha=.28+.16*Math.sin(i+t);ctx.beginPath();ctx.arc(a,b,i%6?.9:1.9,0,7);ctx.fill();
+ }
+ for(let k=0;k<44;k++){
+ const f=k/43;
+ ctx.beginPath();
+ for(let a=0;a<=w+4;a+=4){
+ const u=a/w, z=(u-center)*8,amp= Math.exp(-z*z*.63);
+ const pulse=.28*Math.sin(7*z+t)+.8*Math.sin(3*z-t*.48+f*2.3)+.24*Math.sin(5*z+3*f+t);
+ let b=h*(baseline+(mobile?.025:.16)*(1-u)+(.035+amp*(mobile?.105:.28))*pulse+(f-.5)*(mobile?.105:.29)*Math.cos(10*u+t*.4));
+ const dist=((a-x)**2+(b-y)**2)/18000;
+ b+=(y-b)*.58*Math.exp(-dist);
+ ctx.lineTo(a,b);
+ }
+ ctx.globalAlpha=k%7===0?.86:.31;ctx.lineWidth=k%7===0?1.55:.75;ctx.stroke();
+ }
+ ctx.globalAlpha=1;
+}
+function frame(now){if(now-last>30){t+=Math.min(60,now-last)*.00065;last=now;paint()}raf=requestAnimationFrame(frame)}
+function sync(){cancelAnimationFrame(raf);pause.textContent=playing?'Pause motion':'Play motion';if(playing&&visible&&!document.hidden)raf=requestAnimationFrame(frame)}
+hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();x=e.clientX-r.left;y=e.clientY-r.top});
+hero.onpointerleave=hero.onpointerup=()=>{x=y=-999};
+pause.onclick=()=>{playing=!playing;sync()};
+reduce.onchange=()=>{playing=!reduce.matches;sync()};
+document.onvisibilitychange=sync;
+new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()}).observe(hero);
+new ResizeObserver(resize).observe(hero);
+if(!document.fullscreenEnabled)full.hidden=true;
+full.onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await hero.requestFullscreen()}catch{full.hidden=true}};
+document.onfullscreenchange=()=>{full.textContent=document.fullscreenElement?'Exit full screen':'Full screen ↗';resize()};
+hero.querySelectorAll('a[href^="#"]').forEach(link=>link.onclick=async e=>{if(document.fullscreenElement){e.preventDefault();await document.exitFullscreen();location.hash=link.hash}});
+resize();sync();
+</script></body></html>
