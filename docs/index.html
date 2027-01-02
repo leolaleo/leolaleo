@@ -5,6 +5,7 @@ header{min-height:100vh;min-height:100dvh;position:relative;isolation:isolate;di
 main,footer{max-width:1250px;margin:auto;padding:0 6vw}section{padding-top:95px}h2{font-size:clamp(45px,6vw,84px)}h3{font-size:clamp(24px,3vw,38px);line-height:1.17;letter-spacing:-.035em;margin:12px 0 20px}article{display:grid;grid-template-columns:1.6fr 1fr;gap:9%;padding:50px 0;border-top:1px solid #323a47;scroll-margin-top:20px}article:target{border-color:#ff9988}article p{margin:13px 0}.links a{color:#93e2da}.metric{border-left:1px solid #384251;padding-left:24px;align-self:center}.metric strong{display:block;font:normal clamp(33px,4vw,56px) Georgia;color:#ff9988}.metric p{font-size:15px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:26px 0}.grid a{padding:23px;background:#121b28;text-decoration:none;border-radius:14px;border:1px solid #293441}.grid a:hover{border-color:#90ddd9;transform:translateY(-3px)}.grid strong{display:block;font-size:21px;margin-bottom:6px}.grid small{display:block;color:#95e5db;margin-top:18px}footer{padding-block:72px}
 @media(max-width:740px){header:after{background:linear-gradient(#090e1830,#090e18af 45%,transparent 75%)}article,.grid{grid-template-columns:1fr;gap:16px}.bar,nav,.links{gap:12px;font-size:13px}.intro{padding:5vh 0 12vh}.intro p{max-width:330px}.metric{padding-left:16px}.bar span{display:none}.grid a{padding:17px}header{padding-bottom:24px}.intro h1{font-size:clamp(50px,14vw,85px)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+header.focused{position:fixed;inset:0;z-index:10;height:100dvh;min-height:0;justify-content:flex-end}header.focused nav,header.focused .intro,header.focused .bar span,header.focused:after{display:none}header.focused .bar{justify-content:flex-end}body:has(header.focused){overflow:hidden}header.focused .links{background:#090e18bb;border-radius:30px}
 </style></head><body>
 <header id="top"><canvas aria-hidden="true"></canvas>
 <nav><b>AK / 01</b><div class="links"><a href="#work">Projects</a><a href="#skills">Skill atlas</a><a href="https://github.com/leolaleo">GitHub ↗</a></div></nav>
@@ -63,9 +64,22 @@ reduce.onchange=()=>{playing=!reduce.matches;sync()};
 document.onvisibilitychange=sync;
 new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()}).observe(hero);
 new ResizeObserver(resize).observe(hero);
-if(!document.fullscreenEnabled)full.hidden=true;
-full.onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await hero.requestFullscreen()}catch{full.hidden=true}};
-document.onfullscreenchange=()=>{full.textContent=document.fullscreenElement?'Exit full screen':'Full screen ↗';resize()};
-hero.querySelectorAll('a[href^="#"]').forEach(link=>link.onclick=async e=>{if(document.fullscreenElement){e.preventDefault();await document.exitFullscreen();location.hash=link.hash}});
+function focusWave(on){
+ hero.classList.toggle('focused',on);
+ document.querySelector('main').inert=on;document.querySelector('footer').inert=on;
+ full.textContent=on?'Exit full screen':'Full screen ↗';
+ resize();
+}
+async function leaveWave(){
+ if(document.fullscreenElement)await document.exitFullscreen();
+ focusWave(false);
+}
+full.onclick=async()=>{
+ if(hero.classList.contains('focused'))return leaveWave();
+ focusWave(true);
+ if(document.fullscreenEnabled)try{await hero.requestFullscreen()}catch{/* Keep the viewport view when the browser declines immersive mode. */}
+};
+document.onfullscreenchange=()=>focusWave(!!document.fullscreenElement);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&hero.classList.contains('focused'))leaveWave()});
 resize();sync();
 </script></body></html>
