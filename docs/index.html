@@ -1,85 +1,130 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Abhirami Kathirvel | Curiosity in motion</title>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Abhirami Kathirvel · Machine learning and data science</title>
+<meta name="description" content="Abhirami Kathirvel, Rice ECE graduate. Explore my work in cardiovascular modeling, machine learning and data visualization.">
 <style>
-*{box-sizing:border-box}html{background:#0b101a;color:#f7f3eb;scroll-behavior:smooth}body{margin:0;font:17px/1.55 system-ui,sans-serif}a,button{color:inherit;text-underline-offset:5px}a:hover,button:hover{color:#ff907f}button{font:inherit;background:none;cursor:pointer;border:1px solid #58606e;border-radius:32px;padding:9px 17px}a:focus-visible,button:focus-visible{outline:3px solid #87e1dd;outline-offset:4px}
-header{min-height:100vh;min-height:100dvh;position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:space-between;padding:26px 6vw 38px;background:radial-gradient(ellipse at 78% 50%,#251c32,transparent 62%),#090e18}canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-2}header:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#090e18b8,transparent 63%);pointer-events:none}nav,.bar,.links{display:flex;align-items:center;gap:22px;flex-wrap:wrap;font-size:15px}nav,.bar{justify-content:space-between}nav a,.bar a{text-decoration:none}b,.kicker,small{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.11em;text-transform:uppercase;color:#ff9988}nav b{font-size:16px}h1,h2,h3,p{margin:0}h1,h2{font:normal clamp(58px,8.8vw,144px)/.97 Georgia,serif;letter-spacing:-.055em;margin:20px 0 28px}em{color:#ff9988}p{color:#c4cbd7;max-width:64ch}.intro{padding:60px 0;text-shadow:0 2px 14px #090e18}.intro p{max-width:450px;font-size:clamp(17px,1.6vw,22px)}.go{display:inline-block;background:#ff9988;color:#10131e;border-radius:32px;text-decoration:none;padding:13px 22px;margin-top:26px;font-weight:650;font-size:15px;text-shadow:none}.go:hover{background:#a4efe6;color:#10131e}.bar{color:#b8c5d4}.bar button{font-size:13px}header:fullscreen{width:100%;height:100%;overflow:auto}
-main,footer{max-width:1250px;margin:auto;padding:0 6vw}section{padding-top:95px}h2{font-size:clamp(45px,6vw,84px)}h3{font-size:clamp(24px,3vw,38px);line-height:1.17;letter-spacing:-.035em;margin:12px 0 20px}article{display:grid;grid-template-columns:1.6fr 1fr;gap:9%;padding:50px 0;border-top:1px solid #323a47;scroll-margin-top:20px}article:target{border-color:#ff9988}article p{margin:13px 0}.links a{color:#93e2da}.metric{border-left:1px solid #384251;padding-left:24px;align-self:center}.metric strong{display:block;font:normal clamp(33px,4vw,56px) Georgia;color:#ff9988}.metric p{font-size:15px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:26px 0}.grid a{padding:23px;background:#121b28;text-decoration:none;border-radius:14px;border:1px solid #293441}.grid a:hover{border-color:#90ddd9;transform:translateY(-3px)}.grid strong{display:block;font-size:21px;margin-bottom:6px}.grid small{display:block;color:#95e5db;margin-top:18px}footer{padding-block:72px}
-@media(max-width:740px){header:after{background:linear-gradient(#090e1830,#090e18af 45%,transparent 75%)}article,.grid{grid-template-columns:1fr;gap:16px}.bar,nav,.links{gap:12px;font-size:13px}.intro{padding:5vh 0 12vh}.intro p{max-width:330px}.metric{padding-left:16px}.bar span{display:none}.grid a{padding:17px}header{padding-bottom:24px}.intro h1{font-size:clamp(50px,14vw,85px)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;background:#0a101b;color:#faf6ee}body{margin:0;font:17px/1.55 system-ui,sans-serif}
+a,button{color:inherit;text-underline-offset:5px}a:hover,button:hover{color:#ff9b96}a:focus-visible,button:focus-visible{outline:3px solid #8fe2dc;outline-offset:5px}
+header{position:relative;isolation:isolate;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;justify-content:space-between;padding:30px 6vw;background:radial-gradient(ellipse at 75% 50%,#1e233e,transparent 59%),#090f1b}
+canvas,header:after{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:-2}
+header:after{content:"";background:linear-gradient(90deg,#090f1bd4,#090f1b8a 37%,transparent 65%);z-index:-1}
+nav,.row,.actions,footer{display:flex;align-items:center;gap:22px;flex-wrap:wrap;font-size:15px}nav,.row,footer{justify-content:space-between}nav a,.actions a{text-decoration:none}
+.brand{font:italic bold 29px Georgia,serif;letter-spacing:-3px;color:#ff9b96}.brand span{color:#f4f0ed}
+.intro{padding:52px 0;text-shadow:0 2px 12px #090f1b}
+.tag,.hint,.num{font:600 12px/1.6 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#92dfd3}
+.tag:before{content:"";display:inline-block;border-radius:50%;width:7px;height:7px;background:#92dfd3;margin-right:10px}
+h1,h2,p,h3{margin:0}h1,h2{font:normal clamp(64px,8.65vw,142px)/.95 Georgia,serif;letter-spacing:-.052em;margin:21px 0 28px}em{color:#ff9b96}
+.intro p{color:#d6dfec;max-width:470px;font-size:clamp(18px,1.5vw,22px)}.intro .actions{margin-top:30px}
+a.cta{background:#ff9b96;color:#0a101b;border-radius:28px;font-weight:650;padding:12px 22px;text-shadow:none}a.cta:hover{background:#92dfd3}
+button{cursor:pointer;background:#0a101baa;padding:9px 16px;border:1px solid #526079;border-radius:24px;font:inherit}
+.hint{color:#c5ccdc;font-size:11px}.row{font-size:13px}
+main,footer{max-width:1250px;padding:0 6vw;margin:auto}main{padding-block:84px}h2{font-size:clamp(53px,6vw,94px)}
+article{--accent:#ff9b96;border-top:1px solid #31394a;display:grid;grid-template-columns:38px 1fr 1.18fr;gap:3%;padding:32px 0;scroll-margin-top:15vh}
+article:nth-of-type(3n+2){--accent:#bfaaff}article:nth-of-type(3n){--accent:#92dfd3}
+article:target,article:hover{border-color:var(--accent)}article:target{background:linear-gradient(90deg,transparent,#202638,transparent)}
+.num,article a{color:var(--accent)}h3{font-weight:550;font-size:clamp(21px,2vw,30px);line-height:1.18;letter-spacing:-.035em}article p{font-size:16px;color:#c8d0df}article a{display:inline-block;margin-top:10px;font-weight:600;font-size:15px}article div>p{margin-top:10px;color:#aab9d1;font-size:15px}
+details{margin:20px 0;color:#c8d0df}summary{cursor:pointer;color:#ff9b96}footer{border-top:1px solid #31394a;padding-block:32px}
+header.focused{position:fixed;inset:0;z-index:10;height:100dvh;min-height:0;justify-content:flex-end}header.focused nav,header.focused .intro,header.focused .hint,header.focused:after{display:none}header.focused .row{justify-content:flex-end}body:has(header.focused){overflow:hidden}
+@media(max-width:740px){header{padding:20px 6vw}nav,.row,.actions{font-size:13px;gap:14px}.intro{padding:70px 0 14vh}.intro p{max-width:340px}h1{font-size:clamp(57px,14vw,90px)}header:after{background:linear-gradient(transparent,#090f1bbf 32%,#090f1bab 61%,transparent 81%)}.hint{font-size:10px}.row{gap:10px}.num{grid-row:span 2}article{grid-template-columns:26px 1fr;gap:14px 6px}article>p{grid-column:2}.row .actions{gap:10px}main{padding-block:62px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-header.focused{position:fixed;inset:0;z-index:10;height:100dvh;min-height:0;justify-content:flex-end}header.focused nav,header.focused .intro,header.focused .bar span,header.focused:after{display:none}header.focused .bar{justify-content:flex-end}body:has(header.focused){overflow:hidden}header.focused .links{background:#090e18bb;border-radius:30px}
-</style></head><body>
-<header id="top"><canvas aria-hidden="true"></canvas>
-<nav><b>AK / 01</b><div class="links"><a href="#work">Projects</a><a href="#skills">Skill atlas</a><a href="https://github.com/leolaleo">GitHub ↗</a></div></nav>
-<div class="intro"><div class="kicker">Abhirami Kathirvel · Rice University</div><h1>Curiosity<br><em>in motion.</em></h1><p>I build models and visual tools to study heart signals, forecast flu admissions and read historical records.</p><a class="go" href="#work">Explore five projects ↓</a></div>
-<div class="bar"><span>Move your cursor or touch the wave</span><div class="links"><button id="pause">Pause motion</button><button id="full">Full screen ↗</button></div></div></header>
-<main><section id="work"><div class="kicker">01 / Research & independent work</div><h2>Selected projects</h2>
-<article id="twin"><div><small>01 / Rice × UTHealth Houston</small><h3>Cardiovascular digital twin</h3><strong>Can we work backward from a heartbeat?</strong><p>I used XGBoost to estimate 13 cardiovascular parameters from simulated waveforms. The model learns the inverse of the simulator, going from observable signals back to the settings that produced them.</p><div class="links"><a href="https://latthika.github.io/cardiovascular-digital-twin/">Teammate’s project site ↗</a></div></div><div class="metric"><strong>24 signals</strong>3,750 samples per signal<p>Simulation study with a four-person team. The research code is private.</p></div></article>
-<article id="federated"><div><small>02 / Rice · Team of three</small><h3>Federated learning for breast cancer diagnosis</h3><strong>What changes when the training data stays separate?</strong><p>We split a public breast cancer dataset across ten simulated hospitals. In the main study, each site trained a local model and we averaged its predictions. We compared that approach with pooling the training data.</p><div class="links"><a href="https://github.com/Latthika/Federated-Learning-for-Privacy-Preserving-Breast-Cancer-Diagnosis">Code & methods ↗</a></div></div><div class="metric"><strong>95.2%</strong>Average MLP accuracy vs. 98.0% pooled<p>Across 50 runs with 114 held-out cases. Scaling before the split may inflate both scores. A separate three-site prototype tested FedAvg and FedProx.</p></div></article>
-<article id="graphs"><div><small>03 / With Latthika Selvamurugan</small><h3>Reasoning as Graphs</h3><strong>Can a graph reveal a wrong answer?</strong><p>We turned LLM reasoning steps into graphs. I worked on graph neural networks, evaluation and GNNExplainer. Both networks labeled every answer correct. A simpler model using eight graph features did better.</p><div class="links"><a href="https://latthika.github.io/Reasoning-as-Graphs-Detecting-and-Localising-LLM-Reasoning-Failures-with-Graph-Neural-Networks/">Project site ↗</a><a href="https://github.com/Latthika/Reasoning-as-Graphs-Detecting-and-Localising-LLM-Reasoning-Failures-with-Graph-Neural-Networks">Code ↗</a></div></div><div class="metric"><strong>0 of 75</strong>Wrong answers caught by the GNNs<p>The networks scored 74.4% accuracy. Checking the errors exposed what that number hid.</p></div></article>
-<article id="forecast"><div><small>04 / Independent · Forecasting</small><h3>ForecastLedger</h3><strong>Can a model tell when flu admissions have peaked?</strong><p>My first model projected 63,998 admissions for the week ending January 24, 2026. The recorded total was 16,633. I built a dashboard to compare the models through the rise and the decline.</p><div class="links"><a href="https://leolaleo.github.io/ForecastLedger/">Dashboard ↗</a><a href="https://leolaleo.github.io/ForecastLedger/demo.html">42-second demo ↗</a><a href="https://github.com/leolaleo/ForecastLedger">Code ↗</a></div></div><div class="metric"><strong>52 locations</strong>Weekly flu admission forecasts<p>The live record began on December 30, 2026. Each forecast gets a dated receipt before outcomes arrive.</p></div></article>
-<article id="ink"><div><small>05 / Independent · Document AI</small><h3>InkCheck</h3><strong>Was it 2801 or 280l Broadway?</strong><p>A lowercase L slipped into a street number in an 1899 directory. I built an OCR reader that keeps the scan, original prediction and human correction together so the next reader can check the evidence.</p><div class="links"><a href="https://github.com/leolaleo/InkCheck/raw/refs/heads/main/InkCheck.html">Download HTML ↗</a><a href="https://github.com/leolaleo/InkCheck">Code ↗</a></div></div><div class="metric"><strong>10 → 18</strong>Exact matches out of 20 lines<p>The higher score includes human review on this sample. The standalone OCR model matched 10 lines.</p></div></article>
-<a class="go" href="https://github.com/leolaleo?tab=repositories">All repositories ↗</a></section>
-<section id="skills"><div class="kicker">02 / Methods in practice</div><h2>Skill atlas</h2><p>Choose a skill to see where I used it.</p><div class="grid"><a href="#twin"><strong>Clinical modeling</strong><p>XGBoost · Signal processing · NumPy</p><small>Digital twin ↗</small></a><a href="#federated"><strong>Machine learning</strong><p>PyTorch · scikit-learn · TabNet</p><small>Federated learning ↗</small></a><a href="#graphs"><strong>Graphs & language</strong><p>PyTorch Geometric · GNNExplainer · NLP</p><small>Reasoning as Graphs ↗</small></a><a href="#forecast"><strong>Time series</strong><p>GRU · Quantile forecasts · GitHub Actions</p><small>ForecastLedger ↗</small></a><a href="#ink"><strong>Computer vision</strong><p>OpenCV · CRNN · FastAPI</p><small>InkCheck ↗</small></a><a href="https://github.com/leolaleo?tab=repositories"><strong>Data & visualization</strong><p>Python · SQL · Power BI · Plotly</p><small>All repositories ↗</small></a></div>
-<details><summary>More tools I use</summary><p>R · Tableau · Streamlit · TensorFlow · Keras · Hugging Face · QLoRA · Whisper · LangChain · YOLOv8 · Docker · Google Cloud · MySQL · MongoDB</p></details></section></main>
-<footer class="links"><a href="#top">Back to top ↑</a><a href="https://abhirami-kathirvel.netlify.app/">Portfolio</a><a href="mailto:abhiramikathirvel@gmail.com">Email</a></footer>
-<script>
+</style></head>
+<body><header id="top"><canvas aria-hidden="true"></canvas>
+<nav><a class="brand" href="#top" aria-label="Abhirami Kathirvel">A<span>K</span></a><div class="actions"><a href="#skills">Skills</a><a href="https://abhirami-kathirvel.netlify.app/">Portfolio ↗</a><a href="https://github.com/leolaleo">GitHub ↗</a></div></nav>
+<div class="intro"><div class="tag">Open to full-time roles</div>
+<h1>Abhirami<br><em>Kathirvel</em></h1>
+<p>Machine learning and data science.</p><p>Rice University · Master of Electrical and Computer Engineering</p>
+<div class="actions"><a class="cta" href="#skills">Explore my skills ↓</a><a href="mailto:abhiramikathirvel@gmail.com">Email me ↗</a></div></div>
+<div class="row"><span class="hint">Curiosity in motion &nbsp; / &nbsp; Move or touch the dots</span><div class="actions"><button id="pause">Pause motion</button><button id="full">Full screen ↗</button></div></div>
+</header>
+<main id="skills"><span class="tag">Tools in practice</span><h2>Skill atlas</h2>
+<article id="twin"><span class="num">01</span><div><h3>Signal processing</h3><p>XGBoost · NumPy · time series</p></div><p>I estimated 13 cardiovascular parameters from simulated pressure and flow signals.<br><a href="https://latthika.github.io/cardiovascular-digital-twin/">Cardiovascular digital twin · Team site ↗</a></p></article>
+<article id="federated"><span class="num">02</span><div><h3>Distributed learning</h3><p>PyTorch · MLP · 1D CNN</p></div><p>We compared local predictions from ten simulated hospitals with a model trained on pooled data.<br><a href="https://github.com/Latthika/Federated-Learning-for-Privacy-Preserving-Breast-Cancer-Diagnosis">Breast cancer diagnosis · Methods ↗</a></p></article>
+<article id="graphs"><span class="num">03</span><div><h3>Graph learning</h3><p>PyTorch Geometric · GNNExplainer</p></div><p>I tested whether the structure of an AI model’s reasoning could help identify wrong answers.<br><a href="https://latthika.github.io/Reasoning-as-Graphs-Detecting-and-Localising-LLM-Reasoning-Failures-with-Graph-Neural-Networks/">Reasoning as Graphs · Site ↗</a></p></article>
+<article id="forecast"><span class="num">04</span><div><h3>Forecast evaluation</h3><p>GRU · prediction intervals · GitHub Actions</p></div><p>I compared weekly flu forecasts with a simple baseline and tracked the weeks when both missed the turn.<br><a href="https://leolaleo.github.io/ForecastLedger/">ForecastLedger · Dashboard ↗</a></p></article>
+<article id="ink"><span class="num">05</span><div><h3>Document vision</h3><p>CRNN · OpenCV · FastAPI</p></div><p>I built a review tool that keeps the scan, the OCR reading and each human correction together.<br><a href="https://github.com/leolaleo/InkCheck">InkCheck · Code ↗</a></p></article>
+<article id="data"><span class="num">06</span><div><h3>Experiment design</h3><p>Python · pandas · Power BI</p></div><p>I used a randomized email campaign to compare targeting strategies under the same contact budget.<br><a href="https://github.com/leolaleo/ExperimentLab">ExperimentLab · Analysis ↗</a></p></article>
+<details><summary>More tools I use</summary><p>SQL · R · Tableau · Streamlit · scikit-learn · TensorFlow · Keras · Hugging Face · RAG · QLoRA · Whisper · Docker · Google Cloud</p></details>
+</main><footer><span class="brand">AK</span><div class="actions"><a href="https://github.com/leolaleo?tab=repositories">All repositories ↗</a><a href="https://www.linkedin.com/in/abhirami-kathirvel-a49a7b223/">LinkedIn ↗</a><a href="#top">Back to top ↑</a></div></footer><script>
 const hero=document.querySelector('header'),canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d'),pause=document.querySelector('#pause'),full=document.querySelector('#full');
-let w,h,t=0,x=-999,y=-999,raf,visible=true,last=0;
 const reduce=matchMedia('(prefers-reduced-motion: reduce)');
-let playing=!reduce.matches;
+let playing=!reduce.matches,w,h,x=-999,y=-999,raf,visible=true,last=0,nodes=[],cx,cy,radius,range,clock=0;
+const colors=['#fb8094','#b6a1ff','#77ded5','#f3c77f','#9bc6ff'];
 function resize(){
- const d=Math.min(devicePixelRatio,2);
- w=hero.clientWidth; h=hero.clientHeight;canvas.width=w*d;canvas.height=h*d;ctx.setTransform(d,0,0,d,0,0);paint();
+ w=hero.clientWidth;h=hero.clientHeight;
+ const scale=Math.min(devicePixelRatio||1,2);
+ canvas.width=w*scale;canvas.height=h*scale;ctx.setTransform(scale,0,0,scale,0,0);
+ const mobile=w<=740,focus=hero.classList.contains('focused');
+ cx=w*(focus?.5:mobile?.73:.75);cy=h*(focus?.5:mobile?.7:.49);
+ radius=Math.min(w*(focus?.39:mobile?.39:.21),h*.38);
+ range=Math.min(207,Math.max(95,radius*.66));
+ const count=Math.min(145,Math.ceil(w*h/(mobile?5700:11600)));
+ nodes=Array.from({length:count+43},(_,i)=>{
+  const angle=i*2.399963,dist=radius*Math.sqrt((i+.6)/43);
+  const ox=i<43?cx+dist*Math.cos(angle):w*((i*.618033)%1);
+  const oy=i<43?cy+dist*Math.sin(angle):h*((i*.414214)%1);
+  return {x:ox,y:oy,ox,oy,vx:0,vy:0,color:colors[i%5],size:i%7===0?4:2.1,phase:i*.73};
+ });
+ paint(0);
 }
-function paint(){
+function paint(dt){
  ctx.clearRect(0,0,w,h);
- const mobile=w<741, center=mobile?.68:.74, baseline=mobile?.756:.52;
- const gradient=ctx.createLinearGradient(0,0,w,0);
- gradient.addColorStop(0,'#71dacf');gradient.addColorStop(.49,'#9a96fe');gradient.addColorStop(.77,'#ff887b');gradient.addColorStop(1,'#ffcf99');
- ctx.strokeStyle=gradient;ctx.fillStyle=gradient;
- for(let i=0;i<140;i++){
- const a=((i*.61803+t*.002)%1)*w,b=((i*.3737)%1)*h+8*Math.cos(t+i);
- ctx.globalAlpha=.28+.16*Math.sin(i+t);ctx.beginPath();ctx.arc(a,b,i%6?.9:1.9,0,7);ctx.fill();
+ ctx.strokeStyle='#c3d3ff';ctx.globalAlpha=.13;
+ for(const ring of [.47,.75,1]){ctx.beginPath();ctx.arc(cx,cy,ring*radius,0,Math.PI*2);ctx.stroke()}
+ for(const n of nodes){
+  const dx=n.x-x,dy=n.y-y,d=Math.hypot(dx,dy)||1;
+  n.heat=Math.max(0,1-d/165);
+  const push=n.heat*1.1;
+  n.vx=(n.vx+((n.ox+Math.sin(clock+n.phase)*7-n.x)*.012+dx/d*push)*dt)*(.91**dt);
+  n.vy=(n.vy+((n.oy+Math.cos(clock*.8+n.phase)*7-n.y)*.012+dy/d*push)*dt)*(.91**dt);
+  n.x+=n.vx*dt;n.y+=n.vy*dt;
  }
- for(let k=0;k<44;k++){
- const f=k/43;
- ctx.beginPath();
- for(let a=0;a<=w+4;a+=4){
- const u=a/w, z=(u-center)*8,amp= Math.exp(-z*z*.63);
- const pulse=.28*Math.sin(7*z+t)+.8*Math.sin(3*z-t*.48+f*2.3)+.24*Math.sin(5*z+3*f+t);
- let b=h*(baseline+(mobile?.025:.16)*(1-u)+(.035+amp*(mobile?.105:.28))*pulse+(f-.5)*(mobile?.105:.29)*Math.cos(10*u+t*.4));
- const dist=((a-x)**2+(b-y)**2)/18000;
- b+=(y-b)*.58*Math.exp(-dist);
- ctx.lineTo(a,b);
+ for(let i=0;i<nodes.length;i++){
+  const a=nodes[i];
+  for(let j=i+1;j<nodes.length;j++){
+   const b=nodes[j],d=Math.hypot(a.x-b.x,a.y-b.y);
+   if(d>=range)continue;
+   ctx.globalAlpha=(.34+.55*Math.max(a.heat,b.heat))*(1-d/range);
+   ctx.strokeStyle=a.heat>.18?a.color:'#b7c8ed';
+   ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();
+  }
  }
- ctx.globalAlpha=k%7===0?.86:.31;ctx.lineWidth=k%7===0?1.55:.75;ctx.stroke();
+ for(const n of nodes){
+  ctx.fillStyle=n.color;
+  if(n.size===4||n.heat>.2){ctx.globalAlpha=.12+n.heat*.18;ctx.beginPath();ctx.arc(n.x,n.y,n.size*2.6+n.heat*6,0,Math.PI*2);ctx.fill()}
+  ctx.globalAlpha=Math.min(1,(n.size===4?.98:.75)+n.heat);ctx.beginPath();ctx.arc(n.x,n.y,n.size+n.heat*2,0,Math.PI*2);ctx.fill()
  }
  ctx.globalAlpha=1;
 }
-function frame(now){if(now-last>30){t+=Math.min(60,now-last)*.00065;last=now;paint()}raf=requestAnimationFrame(frame)}
+function frame(now){
+ const dt=Math.min(2,(now-last)/16.67);last=now;clock+=dt*.006;
+ paint(dt);raf=requestAnimationFrame(frame);
+}
 function sync(){cancelAnimationFrame(raf);pause.textContent=playing?'Pause motion':'Play motion';if(playing&&visible&&!document.hidden)raf=requestAnimationFrame(frame)}
-hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();x=e.clientX-r.left;y=e.clientY-r.top});
-hero.onpointerleave=hero.onpointerup=()=>{x=y=-999};
+function track(e){const r=hero.getBoundingClientRect();x=e.clientX-r.left;y=e.clientY-r.top}
+hero.addEventListener('pointermove',track);hero.addEventListener('pointerdown',track);
+hero.onpointerleave=hero.onpointercancel=hero.onpointerup=()=>{x=y=-999};
 pause.onclick=()=>{playing=!playing;sync()};
 reduce.onchange=()=>{playing=!reduce.matches;sync()};
 document.onvisibilitychange=sync;
 new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()}).observe(hero);
 new ResizeObserver(resize).observe(hero);
-function focusWave(on){
+function focusNetwork(on){
  hero.classList.toggle('focused',on);
  document.querySelector('main').inert=on;document.querySelector('footer').inert=on;
  full.textContent=on?'Exit full screen':'Full screen ↗';
  resize();
 }
-async function leaveWave(){
+async function leaveNetwork(){
  if(document.fullscreenElement)await document.exitFullscreen();
- focusWave(false);
+ focusNetwork(false);
 }
 full.onclick=async()=>{
- if(hero.classList.contains('focused'))return leaveWave();
- focusWave(true);
+ if(hero.classList.contains('focused'))return leaveNetwork();
+ focusNetwork(true);
  if(document.fullscreenEnabled)try{await hero.requestFullscreen()}catch{/* Keep the viewport view when the browser declines immersive mode. */}
 };
-document.onfullscreenchange=()=>focusWave(!!document.fullscreenElement);
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&hero.classList.contains('focused'))leaveWave()});
+document.onfullscreenchange=()=>focusNetwork(!!document.fullscreenElement);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&hero.classList.contains('focused'))leaveNetwork()});
 resize();sync();
 </script></body></html>
